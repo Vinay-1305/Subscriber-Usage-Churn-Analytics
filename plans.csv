@@ -1,0 +1,9 @@
+plan_id,plan_name,plan_type,monthly_fee,data_limit_gb,voice_limit_minutes,contract_months
+P01,Prepaid Lite,PREPAID,199,30,300,0
+P02,Prepaid Plus,PREPAID,399,75,600,0
+P03,PREPAID MAX,PREPAID,699,150,1000,0
+P04,Postpaid Basic,POSTPAID,499,50,800,12
+P05,Postpaid Plus,POSTPAID,799,100,1500,12
+P06,Postpaid Premium,POSTPAID,1299,300,3000,24
+P07,Legacy Hybrid,HYBRID,299,40,500,6
+P03,PREPAID MAX,PREPAID,699,150,1000,0
