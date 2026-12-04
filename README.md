@@ -1,5 +1,3 @@
-# Subscriber-Usage-Churn-Analytics
-
 # Subscriber Usage & Churn Analytics
 ### End-to-End Data Engineering Project | Databricks | PySpark
 
